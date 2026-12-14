@@ -6,6 +6,8 @@
 
 One reusable fill-in prompt formula plus one filled example that turns any small product into a studio-quality e-commerce photo. The template locks every photographic decision as a slot — lighting, background, camera angle, lens and style — so a seller swaps in their own product with one or two word changes and pastes it straight into an image tool.
 
+Nine slots: [PRODUCT], [COLOUR], [MATERIAL], [SURFACE], [BACKGROUND], [LIGHTING], [CAMERA ANGLE], [LENS], [STYLE].
+
 ## Run it
 
 ```sh
